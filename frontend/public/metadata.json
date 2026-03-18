@@ -1,0 +1,153 @@
+{
+  "user_query": "university environment high quality images",
+  "ai_analysis": {
+    "primary_query": "high resolution university campus photos",
+    "alternative_queries": [
+      "university environment stock images",
+      "college campus scenery pictures"
+    ],
+    "keywords": [
+      "university",
+      "campus",
+      "students",
+      "library",
+      "classrooms"
+    ],
+    "context": "images of university settings, including buildings, students, and facilities",
+    "style_expectations": "high-quality, realistic, and modern photographs with good lighting and composition"
+  },
+  "quality_standard": "1280x720 minimum",
+  "timestamp": "20251211_234443",
+  "images": [
+    {
+      "image_url": "https://cdn.pixabay.com/photo/2017/09/01/13/56/university-2704306_1280.jpg",
+      "title": "Image 1",
+      "alt": "high resolution university campus photos high resolution",
+      "source_url": "https://cdn.pixabay.com/photo/2017/09/01/13/56/university-2704306_1280.jpg",
+      "context": "High-resolution image for: high resolution university campus photos high resolution",
+      "position": 1,
+      "relevancy_score": 90,
+      "ai_reasoning": "The alt text and context explicitly mention 'university campus', which aligns with the user's intent to find images of university settings. Although the title is generic, the source URL and context suggest the image is a high-resolution photo of a university campus, likely including buildings and possibly students or facilities.",
+      "local_path": "downloaded_images\\university_environment_high_qu_20251211_234443\\FHD_001_score90.jpg",
+      "dimensions": "1280x847",
+      "file_size_kb": 502
+    },
+    {
+      "image_url": "https://images.pexels.com/photos/207692/pexels-photo-207692.jpeg?cs\\u003dsrgb\\u0026dl\\u003dpexels-pixabay-207692.jpg\\u0026fm\\u003djpg",
+      "title": "Image 2",
+      "alt": "high resolution university campus photos high resolution",
+      "source_url": "https://images.pexels.com/photos/207692/pexels-photo-207692.jpeg?cs\\u003dsrgb\\u0026dl\\u003dpexels-pixabay-207692.jpg\\u0026fm\\u003djpg",
+      "context": "High-resolution image for: high resolution university campus photos high resolution",
+      "position": 2,
+      "relevancy_score": 90,
+      "ai_reasoning": "The alt text and context explicitly mention 'university campus', which aligns with the user's request for images of university settings. Although the title is generic, the source URL from Pexels and the description suggest a high-quality, relevant image.",
+      "local_path": "downloaded_images\\university_environment_high_qu_20251211_234443\\FHD_002_score90.jpeg",
+      "dimensions": "2200x1992",
+      "file_size_kb": 624
+    },
+    {
+      "image_url": "https://hub.jhu.edu/assets/uploads/sites/2/2016/08/gilman-hall.jpg",
+      "title": "Image 3",
+      "alt": "high resolution university campus photos high resolution",
+      "source_url": "https://hub.jhu.edu/assets/uploads/sites/2/2016/08/gilman-hall.jpg",
+      "context": "High-resolution image for: high resolution university campus photos high resolution",
+      "position": 3,
+      "relevancy_score": 90,
+      "ai_reasoning": "The alt text and context specifically mention 'university campus', which aligns with the user's request for 'university settings'. The source URL from Johns Hopkins University also suggests the image is of a real university building, likely Gilman Hall, increasing its relevance.",
+      "local_path": "downloaded_images\\university_environment_high_qu_20251211_234443\\FHD_003_score90.jpg",
+      "dimensions": "2487x3623",
+      "file_size_kb": 6587
+    },
+    {
+      "image_url": "https://images.pexels.com/photos/247823/pexels-photo-247823.jpeg?cs\\u003dsrgb\\u0026dl\\u003dpexels-pixabay-247823.jpg\\u0026fm\\u003djpg",
+      "title": "Image 5",
+      "alt": "high resolution university campus photos high resolution",
+      "source_url": "https://images.pexels.com/photos/247823/pexels-photo-247823.jpeg?cs\\u003dsrgb\\u0026dl\\u003dpexels-pixabay-247823.jpg\\u0026fm\\u003djpg",
+      "context": "High-resolution image for: high resolution university campus photos high resolution",
+      "position": 5,
+      "relevancy_score": 90,
+      "ai_reasoning": "The alt text and context explicitly mention 'high resolution university campus photos', which aligns with the user's intent to find images of university settings. Although the title is generic, the source URL and context suggest the image is likely to depict a university campus, satisfying the user's need.",
+      "local_path": "downloaded_images\\university_environment_high_qu_20251211_234443\\FHD_004_score90.jpeg",
+      "dimensions": "2200x1283",
+      "file_size_kb": 468
+    },
+    {
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Ashoka_University_Campus.jpg",
+      "title": "Image 6",
+      "alt": "high resolution university campus photos high resolution",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Ashoka_University_Campus.jpg",
+      "context": "High-resolution image for: high resolution university campus photos high resolution",
+      "position": 6,
+      "relevancy_score": 90,
+      "ai_reasoning": "The alt text and context explicitly mention 'university campus', which aligns with the user's intent to find images of university settings. The source URL also points to a Wikipedia image of a specific university campus, increasing the likelihood that the image depicts a university setting, including buildings and possibly students or facilities.",
+      "local_path": "downloaded_images\\university_environment_high_qu_20251211_234443\\FHD_005_score90.jpg",
+      "dimensions": "4032x3024",
+      "file_size_kb": 2230
+    },
+    {
+      "image_url": "https://www.hull.ac.uk/image-library/general/campus-aerial-from-cottingham-road-panoramic-20170924-dji-0353-redux.xa7f8ecc2.jpg",
+      "title": "Image 7",
+      "alt": "high resolution university campus photos high resolution",
+      "source_url": "https://www.hull.ac.uk/image-library/general/campus-aerial-from-cottingham-road-panoramic-20170924-dji-0353-redux.xa7f8ecc2.jpg",
+      "context": "High-resolution image for: high resolution university campus photos high resolution",
+      "position": 7,
+      "relevancy_score": 90,
+      "ai_reasoning": "The alt text and context explicitly mention 'university campus', which aligns with the user's intent. The source URL also appears to be from a legitimate university website, increasing the likelihood that the image depicts a university setting.",
+      "local_path": "downloaded_images\\university_environment_high_qu_20251211_234443\\FHD_006_score90.jpg",
+      "dimensions": "1920x1080",
+      "file_size_kb": 638
+    },
+    {
+      "image_url": "https://c8.alamy.com/comp/D43B6P/punjab-university-lahore-punjab-pakistan-D43B6P.jpg",
+      "title": "Image 8",
+      "alt": "high resolution university campus photos high resolution",
+      "source_url": "https://c8.alamy.com/comp/D43B6P/punjab-university-lahore-punjab-pakistan-D43B6P.jpg",
+      "context": "High-resolution image for: high resolution university campus photos high resolution",
+      "position": 8,
+      "relevancy_score": 90,
+      "ai_reasoning": "The alt text and context explicitly mention 'high resolution university campus photos', which aligns with the user's intent to find images of university settings. The source URL also points to a specific university, suggesting the image is likely to depict a university campus.",
+      "local_path": "downloaded_images\\university_environment_high_qu_20251211_234443\\FHD_007_score90.jpg",
+      "dimensions": "1300x952",
+      "file_size_kb": 247
+    },
+    {
+      "image_url": "https://webflow-amber-prod.gumlet.io/620e4101b2ce12a1a6bff0e8/67fe609c72a9fd1f77a0250f_pexels-pixabay-159490.jpg",
+      "title": "Image 9",
+      "alt": "high resolution university campus photos high resolution",
+      "source_url": "https://webflow-amber-prod.gumlet.io/620e4101b2ce12a1a6bff0e8/67fe609c72a9fd1f77a0250f_pexels-pixabay-159490.jpg",
+      "context": "High-resolution image for: high resolution university campus photos high resolution",
+      "position": 9,
+      "relevancy_score": 90,
+      "ai_reasoning": "The alt text and context explicitly mention 'high resolution university campus photos', which aligns with the user's intent to find images of university settings, including buildings, students, and facilities. Although the title is generic, the source URL and context suggest the image is likely to be relevant.",
+      "local_path": "downloaded_images\\university_environment_high_qu_20251211_234443\\FHD_008_score90.jpg",
+      "dimensions": "1280x855",
+      "file_size_kb": 267
+    },
+    {
+      "image_url": "https://assets.gqindia.com/photos/65dea2656f6a6d41d5af2609/16:9/w_2560,c_limit/Indian-Institute-of-Management,-Kozhikode.jpg",
+      "title": "Image 11",
+      "alt": "high resolution university campus photos high resolution",
+      "source_url": "https://assets.gqindia.com/photos/65dea2656f6a6d41d5af2609/16:9/w_2560,c_limit/Indian-Institute-of-Management,-Kozhikode.jpg",
+      "context": "High-resolution image for: high resolution university campus photos high resolution",
+      "position": 11,
+      "relevancy_score": 90,
+      "ai_reasoning": "The alt text and context explicitly mention 'high resolution university campus photos', which aligns with the user's intent to find images of university settings. The source URL also points to a specific university, indicating the image is likely of a university campus, satisfying the user's need.",
+      "local_path": "downloaded_images\\university_environment_high_qu_20251211_234443\\FHD_009_score90.jpg",
+      "dimensions": "1920x1080",
+      "file_size_kb": 340
+    },
+    {
+      "image_url": "https://media.cntraveler.com/photos/5c1137222a1ed14acdea31a2/16:9/w_2560,c_limit/GettyImages-594949892.jpg",
+      "title": "Image 12",
+      "alt": "high resolution university campus photos high resolution",
+      "source_url": "https://media.cntraveler.com/photos/5c1137222a1ed14acdea31a2/16:9/w_2560,c_limit/GettyImages-594949892.jpg",
+      "context": "High-resolution image for: high resolution university campus photos high resolution",
+      "position": 12,
+      "relevancy_score": 90,
+      "ai_reasoning": "The alt text and context explicitly mention 'university campus', which aligns with the user's intent to find images of university settings. Although the title is generic, the source URL and context suggest a high-resolution image of a university campus, which would likely include buildings, students, and facilities.",
+      "local_path": "downloaded_images\\university_environment_high_qu_20251211_234443\\FHD_010_score90.jpg",
+      "dimensions": "2560x1440",
+      "file_size_kb": 725
+    }
+  ]
+}
