@@ -10,7 +10,6 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
 lib64/
 parts/
 sdist/
@@ -39,9 +38,12 @@ env/
 # Uploads
 uploads/
 
-# Models (keep the model files but ignore if they're too large)
-# *.safetensors
-# *.bin
+# Models (too large for GitHub)
+*.safetensors
+*.bin
+*.pt
+*.pth
+chroma_db/
 
 # Node
 node_modules/

@@ -4,7 +4,10 @@
       "Bash(find /c/Users/hp/Videos/fyp/code -type f \\\\\\(-name *.py -o -name *.js -o -name *.ts -o -name *.tsx -o -name *.jsx -o -name *.json -o -name *.yaml -o -name *.yml -o -name *.env* \\\\\\) -not -path */node_modules/* -not -path */.next/*)",
       "Bash(find /c/Users/hp/Videos/fyp/code -type f \\\\\\(-name *.py -o -name *.config* -o -name requirements.txt \\\\\\) -not -path */node_modules/* -not -path */__pycache__/*)",
       "Bash(find /c/Users/hp/Videos/fyp/code -type f \\\\\\(-name *.env* -o -name .firebase* -o -name *config* \\\\\\) -not -path */node_modules/* -not -path */.next/*)",
-      "Bash(grep -r \"firebase\\\\|apiKey\\\\|key\\\\s*:\\\\s*['''']sk_\\\\|gsk_\\\\|GROQ\\\\|SECRET\\\\|TOKEN\" /c/Users/hp/Videos/fyp/code --include=*.py --include=*.js --include=*.ts --include=*.tsx --include=*.json --exclude-dir=node_modules --exclude-dir=.next)"
+      "Bash(grep -r \"firebase\\\\|apiKey\\\\|key\\\\s*:\\\\s*['''']sk_\\\\|gsk_\\\\|GROQ\\\\|SECRET\\\\|TOKEN\" /c/Users/hp/Videos/fyp/code --include=*.py --include=*.js --include=*.ts --include=*.tsx --include=*.json --exclude-dir=node_modules --exclude-dir=.next)",
+      "Bash(find c:/Users/hp/Videos/fyp/code -type f -size +10M -not -path */.git/* -not -path */node_modules/*)",
+      "Bash(xargs ls:*)",
+      "Read(//c/Users/hp/Videos/fyp/code/**)"
     ]
   }
 }
